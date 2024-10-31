@@ -5,6 +5,7 @@ The code features an in-built BS solver developed [here](https://www.repository.
 **Capabilities of Evolving Binary Systems**
 * Equal-mass binaries. Our previous work featured many head-on and grazing collisions, see e.g. [arXiv:2108.11995](https://arxiv.org/abs/2108.11995) and [arXiv:2207.05690](https://arxiv.org/abs/2207.05690). The key ingredient in facilitating successful binary evolution in our code is a new initial data superposition for equal-mass binaries, which we call the _equal-mass fix_. Our code also allows for evolutions with plain superposition often used in the literature, but we advise against its use, due to its inherent spurious features. Please refer to [arXiv:2108.11995](https://arxiv.org/abs/2108.11995) to find out about why we use _equal-mass fix_ instead of plain superposition. 
 * Unequal-mass binaries. Our work on equal-mass binaries has also been extended in [arXiv:2212.08023](https://arxiv.org/abs/2212.08023) to unequal-mass binaries, where we use a newly developed _unequal-mass fix_. 
+* High-precision quasi-circular inpirals, first presented in [arXiv:2406.02715](https://arxiv.org/abs/2406.02715). 
 * Star tracking using non-linear least-squares fitting (i.e. you can track the position of the BSs through the evolution). 
 * Apparent Horizon Finder, also available in the main GRChombo code.    
 * Calculation of fluxes as per [arXiv:2203.13845](https://arxiv.org/abs/2203.13845). 
