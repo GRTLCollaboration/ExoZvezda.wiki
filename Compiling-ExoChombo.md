@@ -28,11 +28,7 @@ This will make the tests in parallel using 8 ranks. To run the tests use
 
     make run
 
-which is often easier to read if not done in parallel. To make all the examples use
-
-    make examples -j 8
-
-You can also compile and run the tests, and compile the examples in one go with the command
+which is often easier to read if not done in parallel. You can also compile and run the tests, and compile the examples in one go with the command
 
     make all
 
