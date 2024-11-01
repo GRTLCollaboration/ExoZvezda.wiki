@@ -5,7 +5,6 @@
   * [[License | License]]
 
 * [[Getting started|Getting started]]
-  * [[Compiling Chombo | Compiling Chombo]]
   * [[Compiling ExoChombo | Compiling ExoChombo]]
   * [[Running examples | Running examples]]
 
