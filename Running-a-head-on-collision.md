@@ -1,4 +1,4 @@
-If your code compiles and does not crash after the first few time steps, as described on [Running examples]() page, you should pat yourself on the shoulder. You are now ready to evolve and analyse your first BS head-on collision simulation. Here we will describe how to analyse an equal-mass head-on collision using BSEqualMassFix example using `params.txt` file. 
+If your code compiles and does not crash after the first few time steps, as described on [Running examples](https://github.com/GRTLCollaboration/ExoZvezda/wiki/Running-examples) page, you should pat yourself on the shoulder. You are now ready to evolve and analyse your first BS head-on collision simulation. Here we will describe how to analyse an equal-mass head-on collision using BSEqualMassFix example using `params.txt` file. 
 
 Here we will quote the numerical values in our code units. 
 
