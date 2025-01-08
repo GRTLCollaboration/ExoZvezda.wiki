@@ -1,14 +1,12 @@
-Although many of the parameters in the params.txt file are self explanatory and commented, this page aims to provide a description of the key additional parameters for ExoZvezda.
-
-The GRChombo parameter guide can be found [here](https://github.com/GRChombo/GRChombo/wiki/Guide-to-parameters), which will cover the majority of the variables.
+Although many of the parameters in the params.txt file are self-explanatory and commented, this page aims to provide a description of the key additional parameters for ExoZvezda code. Some parameters are very similar as the ones used in the GRChombo code. The GRChombo parameter guide can be found [here](https://github.com/GRChombo/GRChombo/wiki/Guide-to-parameters). 
 
 ### Single Boson Star Parameters
 
 *  `central_amplitude_CSF` - central amplitude of your boson star, $A(0)$. If simulating a binary, you will have a corresponding `central_amplitude_CSF2` variable to set. 
-* `phase` - a constant phase offset $\delta \phi$, must be given in the form of a multiple of $\pi$. For example, if $\delta \phi = \pi$, then `phase = 1`.
-* `gridpoints` - number of gridpoints used to compute the 1D BS solution. Usually one needs at least $\mathcal{O}(10^5)$ points, however $\mathcal{O}(10^6)$ is recommended. Default is $10^6$.
-* `BS_solver_psc` - a guess for the central value of the conformal factor used in the computation of the BS metric in the isotropic gauge. This is not a feely specifiable variable and the initial guess is refined during the shooting method. Depending on the solution being computed, one may need to adjust its initial guess. Default is 2.0.
-* `BS_solver_omc` - a guess for the central value of the lapse function used in the computation of the BS metric in the isotropic gauge. This is not a feely specifiable variable and the initial guess is refined during the shooting method. Depending on the solution being computed, one may need to adjust its initial guess. Default is 0.5.
+* `phase` - a constant phase offset $\delta \phi$. This parameter must be given in the form of a multiple of $\pi$. For example, if $\delta \phi = \pi$, then `phase = 1`.
+* `gridpoints` - number of grid points used to compute the 1D BS solution. Usually one needs at least $\mathcal{O}(10^5)$ points, however $\mathcal{O}(10^6)$ is recommended. Default is $10^6$.
+* `BS_solver_psc` - a guess for the central value of the conformal factor used in the computation of the BS metric in the isotropic gauge. This is not a feely specifiable variable and the initial guess is refined during the shooting method. Depending on the solution being computed, one may need to adjust their initial guess. Default is 2.0.
+* `BS_solver_omc` - a guess for the central value of the lapse function used in the computation of the BS metric in the isotropic gauge. This is not a feely specifiable variable and the initial guess is refined during the shooting method. Depending on the solution being computed, one may need to adjust their initial guess. Default is 0.5.
 * `BS_solver_verbosity` - a boolean to determine whether more information should be printed out when computing the BS solution in 1D. Default is false.
 * `BS_solver_verbosity` - number of iterations used in the shooting method. Typically 'not too hard to find' solutions converge within 3 to 4 iterations. Default is 17.
 * `star_centre` - $(x,y,z)$ location of the star. Defaults to the center of the grid.
@@ -39,10 +37,10 @@ The GRChombo parameter guide can be found [here](https://github.com/GRChombo/GRC
 
 ### Other Diagnostics Parameters
 * `activate_mass_extraction` - whether to extract the ADM mass. Default is 0.
-* `num_mass_extraction_radii` - a number of extraction radii used for ADM mass extraction
-* `mass_extraction_levels` - a list of levels used for ADM mass extraction, e.g. 1 1 1
+* `num_mass_extraction_radii` - a number of extraction radii used for ADM mass extraction.
+* `mass_extraction_levels` - a list of levels used for ADM mass extraction, e.g. 1 1 1.
 * `mass_extraction_radii` - a list of radii used for ADM mass extraction, e.g. 30. 60. 90.
-* `num_points_phi_mass` - number of angular $\phi$ points in the integration
-* `num_points_theta_mass` - number of angular $\theta$ points in the integration
-* `mass_extraction_center` - center around which to extract the ADM mass
+* `num_points_phi_mass` - number of angular $\phi$ points in the integration.
+* `num_points_theta_mass` - number of angular $\theta$ points in the integration.
+* `mass_extraction_center` - center around which to extract the ADM mass.
 * `calculate_noether_charge` - whether to calculate the Noether charge as a function of time during the evolution. Default is false.
