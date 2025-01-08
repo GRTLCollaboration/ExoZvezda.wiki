@@ -9,7 +9,7 @@ Although many of the parameters in the params.txt file are self-explanatory and 
 * `BS_solver_omc` - a guess for the central value of the lapse function used in the computation of the BS metric in the isotropic gauge. This is not a feely specifiable variable and the initial guess is refined during the shooting method. Depending on the solution being computed, one may need to adjust their initial guess. Default is 0.5.
 * `BS_solver_verbosity` - a boolean to determine whether more information should be printed out when computing the BS solution in 1D. Default is false.
 * `BS_solver_verbosity` - number of iterations used in the shooting method. Typically 'not too hard to find' solutions converge within 3 to 4 iterations. Default is 17.
-* `star_centre` - $(x,y,z)$ location of the star. Defaults to the center of the grid.
+* `star_centre` - $(x,y,z)$ location of the single star. In the binary context this corresponds to the coordinates of the center of mass.  Defaults to the center of the grid.
 * `BS_mass` - anticipated mass of the BS, useful for setting the initial guess for the apparent horizon finder. Default is 1.0. 
 
 ### Potential Parameters
@@ -24,7 +24,13 @@ Although many of the parameters in the params.txt file are self-explanatory and 
 * `BS_rapidity` - rapidity (i.e. $atanh(v)$, where $v$ is the boost velocity in the $x$-direction) of a boson star. Default is 0.0.
 * `BS_separation` - separation between the BSs in the $x$-direction. Default is 0.0.
 * `BS_impact_parameter` - separation between the BSs in the $y$-direction. Default is 0.0.
-* `mass_ratio` - mass ratio of the binary ($q \leq 1$). Default is 1.0. 
+* `mass_ratio` - mass ratio of the binary ($q \leq 1$). Given an unequal mass ratio, the two stars will be placed in the centre of mass frame automatically. Default is 1.0. 
+
+### Parameters Specific to Unequal-mass Binary Initial Data
+
+* `radius_width1` - width of the weight function imposed around star A, see Eq.(24) of https://arxiv.org/abs/2212.08023. Default is 10.
+* `radius_width2` - the same as `radius_width1`, but for star B. Default is a random 20.
+* `conformal_factor_power` - the power applied to the conformal factor in the construction of unequal-mass initial data, see Eq.(A.4) of https://arxiv.org/abs/2212.08023. Default is 4, which is what is recommended and used in the results of https://arxiv.org/abs/2212.08023 paper.
 
 ### Star Tracking 
 * `do_star_track` - whether to do start tracking or not. Default is false.
