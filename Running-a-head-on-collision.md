@@ -2,7 +2,7 @@ If your code compiles and does not crash after the first few time steps, as desc
 
 Here we will quote the numerical values in our code units. 
 
-In this parameter file we set-up a binary with horizontal separation of $d=14$ and consisting of two solitonic BSs ($\sigma_0 = 0.2$) with $A(0) = 0.17$. These stars have individual masses of $m_{\rm{BS}} = 0.7134$ and compactness of $C \sim 0.222$. They are then boosted towards each other along the $x$-axis with rapidities of 0.1, which corresponds to a boost velocity of $v \sim 0.099668$. 
+In this parameter file we set-up a binary with horizontal separation of $d=14$ and consisting of two solitonic BSs ($\sigma_0 = 0.2$) with $A(0) = 0.17$. These stars have individual masses of $m_{\rm{BS}} = 0.7134$ and compactness of $C \sim 0.222$. They are then boosted towards each other along the $x$-axis with rapidities of 0.1, which correspond to a boost velocities of $v \sim 0.099668$. 
 
 As we are simulating fairy compact BSs (which are also stable), it is reasonable to expect that during the evolution after merger we will form a black hole. In order to understand what happens during the evolution, it is useful to monitor (i) the maximum of the scalar field modulus located in the `mod_phi_max.dat` file (ii) the stars' x-positions as functions of time located in `StarCentres.dat` file (iii) the mass of a black hole from apparent horizon finder. Below we include the plot of these diagnostics as functions of time. Note that the star positions have been rescaled by factors of 1/6 in order to fit all the data in one plot. 
 
