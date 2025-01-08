@@ -5,8 +5,11 @@ This section contains the following:
 1. A detailed description of the conventions used for boson-star Lagrangian and potentials
   * [[Variable conventions | Variable conventions]]
 
-2. A guide to the parameters specific to this modified gravity code
+2. A guide to the parameters specific to this code
   * [[Guide to parameters | Guide to parameters]]
 
-4. A description of how to make a new Example and/or Source code
-  * [[Adding Examples|Adding Examples]]
+3. Example of running and analysing a BS head-on collision
+  * [[Running a binary head-on collision|Running a binary head-on collision]]
+
+4. Example of running and analysing a BS inspiral
+  * [[Running a binary inspiral|Running a binary inspiral]]
