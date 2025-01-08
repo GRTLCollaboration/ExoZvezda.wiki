@@ -6,7 +6,9 @@ In this parameter file we set-up a binary with horizontal separation of $d=14$ a
 
 As we are simulating fairy compact BSs (which are also stable), it is reasonable to expect that during the evolution after merger we will form a black hole. In order to understand what happens during the evolution, it is useful to monitor (i) the maximum of the scalar field modulus located in the `mod_phi_max.dat` file (ii) the stars' x-positions as functions of time located in `StarCentres.dat` file (iii) the mass of a black hole from apparent horizon finder. Below we include the plot of these diagnostics as functions of time. Note that the star positions have been rescaled by factors of 1/6 in order to fit all the data in one plot. 
 
+<p align="center">
 <img src="https://github.com/user-attachments/assets/fa0e11a0-b553-4103-a8b0-fad50c1ca430" alt="equal-mass" width="400" height="300">
+</p>
 
 The tell-tales of a good evolution here are as follows: (i) the scalar field remains constant throughout the evolution up to close to merger, so our stars are in equilibrium, (ii) after the merger indicated by the dashed black line, the scalar field starts to drop to zero - we form a black hole and most of the scalar field falls into it, (iii) black hole formation is further confirmed by the apparent horizon finder, and we plot the final black hole mass it estimates as well.  
 
