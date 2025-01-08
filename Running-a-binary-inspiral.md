@@ -11,7 +11,7 @@ Below we attach a similar figure to the previous example, showing rescaled stars
 Additionally, we plot the real part of the (22)-mode of the gravitational wave signal resulting from this run:
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/dca31b68-0386-4317-805a-1ea482d778bb" alt="Weyl4-inspiral" width="400" height="300">
+<img src="https://github.com/user-attachments/assets/256ea35a-bc8f-45f1-8ac6-304b1b860ad5" alt="Weyl4-inspiral" width="400" height="300">
 </p>
 
 
