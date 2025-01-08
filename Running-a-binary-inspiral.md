@@ -8,7 +8,7 @@ Below we attach a similar figure to the previous example, showing rescaled stars
 <img src="https://github.com/user-attachments/assets/a9c1029f-8957-43de-be0b-861571ce34db" alt="equal-mass-inspiral" width="400" height="300">
 </p>
 
-Additionally, we plot the gravitational wave signal resulting from this run:
+Additionally, we plot the real part of the (22)-mode of the gravitational wave signal resulting from this run:
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/dca31b68-0386-4317-805a-1ea482d778bb" alt="Weyl4-inspiral" width="400" height="300">
