@@ -14,6 +14,8 @@
   * [[Running a binary head-on collision | Running a head-on collision]]
   * [[Running a binary inspiral | Running a binary inspiral]]
 
+* [[Contributing to ExoZvezda | Contributing to ExoZvezda]]
+
 * [[Contact us | Contact us]]
 
 
