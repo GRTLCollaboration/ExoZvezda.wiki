@@ -5,7 +5,7 @@
   * [[License | License]]
 
 * [[Getting started|Getting started]]
-  * [[Compiling ExoChombo | Compiling ExoChombo]]
+  * [[Compiling ExoZvezda | Compiling ExoZvezda]]
   * [[Running examples | Running examples]]
 
 * [[Doing physics with GRChombo | Doing physics with GRChombo]]
