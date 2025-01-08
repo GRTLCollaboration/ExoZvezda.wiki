@@ -4,4 +4,10 @@ After running a binary BS head-on collision, you may find it interesting to cons
 <img src="https://github.com/user-attachments/assets/a9c1029f-8957-43de-be0b-861571ce34db" alt="equal-mass-inspiral" width="400" height="300">
 </p>
 
+Additionally, we plot the gravitational wave signal resulting from this run:
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/88b6c331-7cdb-429b-b7a4-b9bc19facee4" alt="equal-mass-inspiral" width="400" height="300">
+</p>
+
 
