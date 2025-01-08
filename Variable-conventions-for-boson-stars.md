@@ -24,3 +24,5 @@ In our code we have 3 possible potentials you can choose from:
 * **Solitonic potential**, with $\sigma_0$ denoting the self-interaction term:
 
   $$V=\mu^2|\varphi|^2 \left(1-2\frac{|\varphi|^2}{\sigma_0^2} \right)^2$$
+
+Implementation of other BS potentials should be straight-forward. 
