@@ -3,7 +3,7 @@ These sections assume that you have successfully followed the compilation instru
 This section contains the following:
 
 1. A detailed description of the conventions used for boson-star Lagrangian and potentials
-  * [[Variable conventions | Variable conventions]]
+  * [[Variable conventions for boson stars | Variable conventions for boson stars]]
 
 2. A guide to the parameters specific to this code
   * [[Guide to parameters | Guide to parameters]]
