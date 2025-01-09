@@ -16,12 +16,12 @@ Although many of the parameters in the params.txt file are self-explanatory and 
 ### Potential Parameters
 * `scalar_mass` - the value of the scalar mass $\mu$. Default is 1.0.
 * `phi4_coeff` - the value of $\lambda$ coefficient. Default is 0.0.
-* `solitonic` - a boolean to determine whether you want to use a solitonic potential. Default is false.
+* `solitonic` - a boolean to determine whether you want to use a solitonic potential. Default is `false`.
 * `sigma_solitonic` - the value of the $\sigma_0$ self-interaction term. Default is 0.2.
 
 ### Binary Boson Star Parameters
 
-* `antiboson` - a boolean to determine whether one of the stars in the binary should have a negative frequency. Default is false.
+* `antiboson` - a boolean to determine whether one of the stars in the binary should have a negative frequency. Default is `false`.
 * `BS_rapidity` - rapidity (i.e. $atanh(v)$, where $v$ is the boost velocity in the $x$-direction) of a boson star. Default is 0.0.
 * `BS_separation` - separation between the BSs in the $x$-direction. Default is 0.0.
 * `BS_impact_parameter` - separation between the BSs in the $y$-direction. Default is 0.0.
@@ -34,7 +34,7 @@ Although many of the parameters in the params.txt file are self-explanatory and 
 * `conformal_factor_power` - the power applied to the conformal factor in the construction of unequal-mass initial data, see Eq.(A.4) of https://arxiv.org/abs/2212.08023. Default is 4, which is what is recommended and used in the results of https://arxiv.org/abs/2212.08023 paper.
 
 ### Star Tracking 
-* `do_star_track` - whether to do start tracking or not. Default is false.
+* `do_star_track` - whether to do start tracking or not. Default is `false`.
 * `number_of_stars` - number of stars. Default is 1. 
 * `star_points` - number of points to be used in the fitting of stars' positions. This would depend on the level you are tracking it on, usually 5-15 should be enough. Default is 11.
 * `star_track_width_A` - the total coordinate length of the interval along which we are finding the stars' positions. Default is 3. When we are fitting along a fixed coordinated direction, e.g. $x$ with the previous center at $x_{\rm{BS}}$, to the left of $x_{\rm{BS}}$ we will consider the interval up to $(x_{\rm{BS}} - 1.5)$, whilst to the right an interval of $x_{\rm{BS}}+1.5$, therefore resulting in the total coordinate length of 3. 
@@ -50,4 +50,4 @@ Although many of the parameters in the params.txt file are self-explanatory and 
 * `num_points_phi_mass` - number of angular $\phi$ points in the integration.
 * `num_points_theta_mass` - number of angular $\theta$ points in the integration.
 * `mass_extraction_center` - center around which to extract the ADM mass.
-* `calculate_noether_charge` - whether to calculate the Noether charge as a function of time during the evolution. Default is false.
+* `calculate_noether_charge` - whether to calculate the Noether charge as a function of time during the evolution. Default is `false`.
