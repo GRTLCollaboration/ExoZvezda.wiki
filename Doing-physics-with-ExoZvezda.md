@@ -9,7 +9,7 @@ This section contains the following:
   * [[Guide to parameters | Guide to parameters]]
 
 3. Example of running and analysing a BS head-on collision
-  * [[Running a binary head-on collision | Running a binary head-on collision]]
+  * [[Running a head-on collision | Running a head-on collision]]
 
 4. Example of running and analysing a BS inspiral
   * [[Running a binary inspiral|Running a binary inspiral]]
