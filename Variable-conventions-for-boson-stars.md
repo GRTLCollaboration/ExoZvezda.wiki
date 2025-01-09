@@ -1,3 +1,5 @@
+### General Theory
+
 For boson stars, we assume the following Lagrangian
 
 $$
@@ -26,3 +28,14 @@ In our code we have 3 possible potentials you can choose from:
   $$V=\mu^2|\varphi|^2 \left(1-2\frac{|\varphi|^2}{\sigma_0^2} \right)^2$$
 
 Implementation of other BS potentials should be straight-forward. 
+
+### Computation of 1D boson star solutions
+
+The 1D solver has been developed by Robin Croft and the detailed implementation can be found in his [thesis](https://www.repository.cam.ac.uk/items/9e5f4bd8-93a2-4aa9-8967-39a93906205f). In brief, in isotropic gauge we assume:
+
+$$
+\begin{equation}
+  \rm{d}s^2 = -\Omega^2(r) \rm{d}t^2 + \Psi^2(r) \rm{d}\underline{x}^2,
+\end{equation}
+$$
+where $\Omega$ is the lapse function and $\Psi$ is the conformal factor. When solving for the BS solution, one needs to provide the central amplitude of the boson star, i.e. $A(0)$, and find the rest of the functions $\Omega$, $\Psi$ and $\omega$ that satisfy the Einstein-Klein-Gordon system of the equations. In order to obtain the right solution, we use a shooting method, where first the initial guesses for the central values of $\Psi(0)$ and $\Omega(0)$ are provided and then refined to obtain the correct asymptotics of the BS solution. A bisection algorithm is applied to find the correct frequency $\omega$, yielding the required ground state. 
