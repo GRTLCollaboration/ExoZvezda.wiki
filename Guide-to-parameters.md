@@ -7,8 +7,9 @@ Although many of the parameters in the params.txt file are self-explanatory and 
 * `gridpoints` - number of grid points used to compute the 1D BS solution. Usually one needs at least $\mathcal{O}(10^5)$ points, however $\mathcal{O}(10^6)$ is recommended. Default is $10^6$.
 * `BS_solver_psc` - a guess for the central value of the conformal factor used in the computation of the BS metric in the isotropic gauge. This is not a feely specifiable variable and the initial guess is refined during the shooting method. Depending on the solution being computed, one may need to adjust their initial guess. Default is 2.0.
 * `BS_solver_omc` - a guess for the central value of the lapse function used in the computation of the BS metric in the isotropic gauge. This is not a feely specifiable variable and the initial guess is refined during the shooting method. Depending on the solution being computed, one may need to adjust their initial guess. Default is 0.5.
-* `BS_solver_verbosity` - a boolean to determine whether more information should be printed out when computing the BS solution in 1D. Default is false.
-* `BS_solver_verbosity` - number of iterations used in the shooting method. Typically 'not too hard to find' solutions converge within 3 to 4 iterations. Default is 17.
+* `BS_solver_verbosity` - a boolean to determine whether more information should be printed out when computing the BS solution in 1D. Default is `false`.
+* `enable_matching` - a boolean to determine whether to enable matching to the asymptotic solution or not. If set to `false`, the solution is truncated smoothly to zero at radius where exponentially growing modes start to kick in. Default is `true`.
+* `niter` - number of iterations used in the shooting method. Typically 'not too hard to find' solutions converge within 3 to 4 iterations. Default is 17.
 * `star_centre` - $(x,y,z)$ location of the single star. In the binary context this corresponds to the coordinates of the center of mass.  Defaults to the center of the grid.
 * `BS_mass` - anticipated mass of the BS, useful for setting the initial guess for the apparent horizon finder. Default is 1.0. 
 
