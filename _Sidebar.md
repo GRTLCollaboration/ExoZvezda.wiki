@@ -2,6 +2,7 @@
 
 * [[Home|Home]]
   * [[Capabilities | Capabilities]]
+  * [[Research output | Research output]]
   * [[License | License]]
 
 * [[Getting started|Getting started]]
